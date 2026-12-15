@@ -1,0 +1,12 @@
+python-dotenv
+pypdf
+pymupdf
+pandas
+sentence-transformers
+faiss-cpu
+requests
+streamlit
+sqlmodel
+pyarabic
+nltk
+rouge-score
